@@ -1,26 +1,26 @@
 services:
     server:
         build: ./server
-        container_name: api
+        container_name: htop-api
         environment:
             - API_PORT=3000
-        ports:
-            - '3000:3000'
         pid: 'host'
         volumes:
             - /proc:/host_proc:ro
         networks:
             - htop-network
+        restart: unless-stopped
 
     frontend:
         build: ./frontend
-        container_name: frontend
+        container_name: htop-frontend
         ports:
-            - '3001:80'
+            - '3004:80'
         networks:
             - htop-network
         environment:
             - NODE_ENV=production
+        restart: unless-stopped
 
 networks:
     htop-network:

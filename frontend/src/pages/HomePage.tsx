@@ -20,6 +20,7 @@ const HomePage = () => {
                     <option value="500">2 Hz</option>
                     <option value="200">5 Hz</option>
                     <option value="100">10 Hz</option>
+                    <option value="16">60 Hz</option>
                 </select>
             </header>
             <div className="grid grid-cols-2 gap-8 w-max">
