@@ -36,7 +36,7 @@ const RAMUsage = (props: Props) => {
     }
 
     return (
-        <div className="flex flex-col w-full gap-2 pb-4 border-2 rounded-md border-secondary">
+        <div className="flex flex-col gap-2 pb-4 border-2 rounded-md border-secondary">
             <header className="flex justify-between p-2 px-4 rounded-t-md bg-secondary">
                 <h1>RAM Usage</h1>
                 <span className="flex gap-1">

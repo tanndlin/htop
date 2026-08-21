@@ -23,7 +23,7 @@ const HomePage = () => {
                     <option value="16">60 Hz</option>
                 </select>
             </header>
-            <div className="grid grid-cols-2 gap-8 w-max">
+            <div id="main-container">
                 <CPUUsage refreshRate={refreshRate} />
                 <RAMUsage refreshRate={refreshRate} />
             </div>

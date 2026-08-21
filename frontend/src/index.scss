@@ -56,3 +56,16 @@ input[type='text'] {
 ::-webkit-scrollbar-thumb:hover {
   background: #555;
 }
+
+#main-container {
+  display: grid;
+  gap: 32px;
+  width: max-content;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  @media (max-width: 1440px) {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, 1fr);
+  }
+}
